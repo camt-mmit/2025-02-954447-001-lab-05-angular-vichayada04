@@ -1,3 +1,5 @@
 import { Routes } from '@angular/router';
+import { HelloWorld } from './hello-world/hello-world';
+export const routes: Routes = [{ path: ''
 
-export const routes: Routes = [];
+, redirectTo: 'hello-world', pathMatch: 'full' },{ path: 'hello-world', component: HelloWorld },];
